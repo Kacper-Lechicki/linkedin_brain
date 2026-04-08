@@ -86,6 +86,7 @@ ipython_config.py
 #   For a library or package, you might want to ignore these files since the code is
 #   intended to run in multiple environments; otherwise, check them in:
 # .python-version
+.python-version
 
 # pipenv
 #   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.
@@ -136,6 +137,8 @@ celerybeat.pid
 
 # Environments
 .env
+.env.*
+!.env.example
 .envrc
 .venv
 env/
@@ -143,6 +146,10 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+
+# OS / editor local files
+.DS_Store
+.idea/
 
 # Spyder project settings
 .spyderproject
@@ -205,3 +212,7 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Local debug artifacts
+debug_*.html
+debug_*.py
